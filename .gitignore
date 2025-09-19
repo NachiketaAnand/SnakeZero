@@ -1,0 +1,5 @@
+echo "venv/
+__pycache__/
+*.pyc
+model/model.pth
+.DS_Store" > .gitignore
